@@ -1,4 +1,4 @@
-# TestLync (`meddev`)
+# TestLync
 
 > **Status:** 🚧 **In Active Development** — Features, UI, and backend integrations are currently being built and refined.
 
